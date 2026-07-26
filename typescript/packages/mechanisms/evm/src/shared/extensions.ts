@@ -8,6 +8,13 @@ import { signEip2612Permit } from "../exact/client/eip2612";
 import { signErc20ApprovalTransaction } from "../exact/client/erc20approval";
 import { resolveExtensionRpcCapabilities, type ExactEvmSchemeOptions } from "./rpc";
 
+export {
+  BUILDER_CODE_KEY,
+  resolveDataSuffix,
+  appendDataSuffix,
+} from "./extensions/index";
+export type { DataSuffixContext, BuilderCodeFacilitatorExtension } from "./extensions/index";
+
 /**
  * Attempts to sign an EIP-2612 permit for gasless Permit2 approval.
  *
